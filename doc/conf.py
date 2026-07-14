@@ -38,7 +38,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = u'nTap'
-copyright = u'2025, ntop'
+copyright = u'2026, ntop'
 author = u'ntop'
 
 # The version info for the project you're documenting, acts as replacement for
