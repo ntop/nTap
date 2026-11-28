@@ -1,0 +1,41 @@
+{
+ "sidebar": [
+  {
+   "text": "User's Guide",
+   "items": [
+    {
+     "text": "Introduction",
+     "link": "/introduction"
+    },
+    {
+     "text": "Installation",
+     "link": "/installation"
+    },
+    {
+     "text": "License",
+     "link": "/license"
+    },
+    {
+     "text": "Use Cases",
+     "link": "/usecases"
+    },
+    {
+     "text": "Using nTap with Open vSwitch",
+     "link": "/ovs"
+    },
+    {
+     "text": "Performance and Hardware Sizing",
+     "link": "/sizing"
+    },
+    {
+     "text": "Developing nTap-based Applications",
+     "link": "/sdk"
+    },
+    {
+     "text": "Frequently Asked Questions",
+     "link": "/faq"
+    }
+   ]
+  }
+ ]
+}
